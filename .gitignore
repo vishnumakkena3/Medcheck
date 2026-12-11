@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+backups/
+data/uk_medicines/f_amp2_3051126.xml
+data/uk_medicines/f_ampp2_3051126.xml
+.DS_Store
